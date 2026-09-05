@@ -2,11 +2,11 @@
 
 # 👋 Hi, I'm Nayab Nayyer
 
-### AI/ML Engineer • Python • Machine Learning • Deep Learning • NLP
+### AI/ML Engineer • Python • Machine Learning • Deep Learning • Generative AI
 
-CS Graduate & Silver Medalist • AI Intern • Lahore, Pakistan
+**Computer Science Graduate & Silver Medalist · AI Intern · Lahore, Pakistan**
 
-[LinkedIn](https://linkedin.com/in/nayab-nayyer) •
+[LinkedIn](https://www.linkedin.com/in/nayab-nayyer-2b6803321/) •
 [Email](mailto:nayabnayyer882@gmail.com) •
 [GitHub](https://github.com/nayabnayyer)
 
@@ -16,163 +16,225 @@ CS Graduate & Silver Medalist • AI Intern • Lahore, Pakistan
 
 ## 🚀 What I Build
 
-🤖 AI & LLM Applications  
-🧠 Machine Learning Systems  
-💬 NLP & Semantic Search  
-👁️ Deep Learning & Computer Vision  
-📊 Data-driven Applications  
+I enjoy building practical AI systems that move beyond a model inside a notebook — from machine learning applications and NLP systems to deep learning and LLM-powered tools.
+
+🤖 AI & LLM Applications
+🧠 Machine Learning Systems
+💬 NLP & Semantic Search
+👁️ Deep Learning & Computer Vision
+⚙️ AI Application Development
+📊 Model Evaluation & Explainability
 
 ---
 
-## ⭐ Featured Projects
+# ⭐ Featured Projects
 
-### 🏥 MedPredict Pro
+## 🏥 MedPredict Pro
+
 **Medical Cost Prediction · Machine Learning · Streamlit**
 
-An end-to-end machine learning application for predicting medical insurance costs.
+An end-to-end machine learning application for predicting medical insurance costs from demographic and health-related features.
 
-**Tech Stack**
+### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
 
-- Data preprocessing and feature engineering
-- Outlier handling and categorical encoding
-- Hyperparameter optimization
-- Model evaluation
-- Interactive Streamlit deployment
-- **R² Score: 0.89**
+### Highlights
+
+* Data preprocessing and feature engineering
+* IQR-based outlier handling
+* One-hot encoding and feature scaling
+* Random Forest regression
+* RandomizedSearchCV hyperparameter optimization
+* Interactive Streamlit deployment
+* **R² Score: 0.89**
 
 📁 [View Repository](https://github.com/nayabnayyer/MedPredictPro-Medical_Cost_Prediction_Web_Application.git)
 
 ---
 
-### 🤖 DecodeBot
+## 🤖 DecodeBot
+
 **Hybrid NLP · Semantic Search · Generative AI**
 
-A hybrid AI chatbot combining rule-based NLP, semantic search, and generative AI.
+A hybrid conversational AI system combining deterministic rules, semantic retrieval, external tools, and Gemini-based generation.
 
-**Tech Stack**
+### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-orange?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-API-8E75B2?style=flat-square&logo=google&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-API-8E75B2?style=flat-square\&logo=google\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
 
-- Semantic retrieval using FAISS
-- Rule-based intent processing
-- Gemini API integration
-- Calculator, weather, and web search tools
-- Multi-chat conversation interface
+### Highlights
+
+* Multi-stage hybrid routing architecture
+* Semantic retrieval using FAISS
+* Rule-based intent processing
+* Gemini API integration
+* Calculator, weather, and web-search tools
+* Session-based multi-chat interface
+* Confidence-based response routing
 
 📁 [View Repository](https://github.com/nayabnayyer/DecodeBot-AI-Chatbot-Assistant.git)
 
 ---
 
-### 🎯 PathAI
-**NLP · Recommendation Systems · Explainable Recommendations**
+## 🎯 PathAI
 
-An AI-powered career recommendation system using NLP and text similarity.
+**NLP · Recommendation Systems · Career Intelligence**
 
-**Tech Stack**
+An AI-powered career recommendation system that uses NLP and text similarity to match skills with career paths and identify potential skill gaps.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### Tech Stack
 
-- TF-IDF-based text representation
-- Cosine similarity for recommendations
-- Skill matching and gap analysis
-- Career recommendation and roadmap generation
-- Interactive dashboard with visualizations
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
+
+### Highlights
+
+* TF-IDF text representation
+* Cosine similarity
+* Skill matching and gap analysis
+* Career recommendation
+* Personalized roadmap generation
+* Interactive Streamlit dashboard
 
 📁 [View Repository](https://github.com/nayabnayyer/PathAI-AI-Career-Recommendation-System.git)
 
 ---
 
-### 🩻 Explainable Pneumonia Detection
+## 🩻 Explainable Pneumonia Detection
+
 **Deep Learning · Computer Vision · Explainable AI**
 
-A CNN-based project for pneumonia detection from chest X-ray images.
+An experimental research prototype investigating pneumonia classification from chest X-ray images using CNNs, with a focus on **class imbalance, model evaluation, and Grad-CAM explainability**.
 
-**Tech Stack**
+### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square\&logo=keras\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.10.0-blue?style=flat-square\&logo=opencv\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
 
-🚧 **Ongoing Project**
+### Highlights
 
-Currently exploring CNN-based image classification, model evaluation, error analysis, and Grad-CAM explainability.
+* CNN-based binary image classification
+* Class imbalance investigation
+* Class weighting and targeted augmentation experiments
+* Model comparison using class-specific metrics
+* False-positive and false-negative analysis
+* Grad-CAM attribution analysis
+* Interactive Streamlit research prototype
+* Explicit examination of model limitations and interpretability
+
+📁 [View Repository](https://github.com/nayabnayyer/Explainable-Pneumonia-Detection.git)
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technical Skills
 
-### Programming & Data
+## Programming & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 `Pandas` · `NumPy` · `Matplotlib` · `Seaborn`
 
-### Machine Learning
+## Machine Learning
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
 
-`Feature Engineering` · `Classification` · `Regression` · `Model Evaluation`
+`Regression` · `Classification` · `Feature Engineering` · `Model Evaluation` · `Hyperparameter Optimization`
 
-### Deep Learning & Computer Vision
+## Deep Learning & Computer Vision
 
-`TensorFlow` · `Keras` · `CNNs` · `Image Classification` · `Grad-CAM`
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square\&logo=keras\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
 
-### NLP & Generative AI
+`CNNs` · `Image Classification` · `Grad-CAM` · `Computer Vision`
 
-`TF-IDF` · `Cosine Similarity` · `FAISS` · `Semantic Search` · `Gemini API` · `LLM Applications`
+## NLP & Generative AI
 
-### Development & Deployment
+`TF-IDF` · `Cosine Similarity` · `FAISS` · `Semantic Search` · `LLM APIs` · `Gemini` · `Prompt Engineering`
 
-`Git` · `GitHub` · `Streamlit` · `Streamlit Cloud`
+## Development & Deployment
 
----
-
-## 🌱 Currently Exploring
-
-| Area | Technologies |
-|---|---|
-| ⚡ AI Engineering | FastAPI · Docker |
-| 🤖 LLM Applications | RAG · Gemini · LLM APIs |
-| 🧩 Agentic AI | LangChain · AI Agents |
-| 📊 Evaluation | LLM Evaluation · Model Evaluation |
-| 🚀 MLOps | MLflow · Deployment |
+`Git` · `GitHub` · `Streamlit` · `Streamlit Cloud` · `FastAPI` · `Docker`
 
 ---
 
-## 💼 What I'm Working On
+# 🌱 Currently Exploring
 
-🔹 AI/ML engineering projects  
-🔹 Deep learning and computer vision  
-🔹 LLM-powered applications  
-🔹 RAG and agentic AI  
-🔹 Model evaluation and deployment  
-🔹 Strengthening Python and ML fundamentals  
+| Area                | Technologies                      |
+| ------------------- | --------------------------------- |
+| ⚡ AI Engineering    | FastAPI · Docker                  |
+| 🤖 LLM Applications | RAG · LLM APIs                    |
+| 🧩 Agentic AI       | LangChain · LangGraph · AI Agents |
+| 📊 Evaluation       | LLM Evaluation · Model Evaluation |
+| 🚀 MLOps            | MLflow · Deployment               |
 
 ---
 
-## 📫 Let's Connect
+# 💼 What I'm Working Toward
 
-💼 [LinkedIn](https://linkedin.com/in/nayab-nayyer)  
+I'm currently focused on strengthening my skills in:
+
+🔹 AI/ML engineering
+🔹 Deep learning and computer vision
+🔹 Generative AI and LLM applications
+🔹 RAG and agentic systems
+🔹 Model evaluation and explainability
+🔹 Building reliable, deployable AI applications
+
+---
+
+# 📈 My AI Journey
+
+```text
+Machine Learning
+       ↓
+NLP & Recommendation Systems
+       ↓
+Generative AI & LLM Applications
+       ↓
+Deep Learning & Computer Vision
+       ↓
+Explainability & Model Evaluation
+       ↓
+AI Engineering
+```
+
+I'm especially interested in the intersection of **machine learning, deep learning, generative AI, and reliable AI systems**.
+
+---
+
+# 📫 Let's Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/nayab-nayyer-2b6803321/)
 📧 [nayabnayyer882@gmail.com](mailto:nayabnayyer882@gmail.com)
 
 ---
 
-## ⚡ Fun Fact
+# ⚡ Fun Fact
 
 I started with a medical cost predictor and somehow ended up building chatbots, recommendation systems, and neural networks.
 
 Apparently, I like making things harder for myself. 😭
 
-> *Ship before you feel ready.*
+> *Build it. Question it. Improve it.*
 >
 > — Nayab
+
+---
+
+<div align="center">
+
+### 🌸 Thanks for stopping by!
+
+</div>
