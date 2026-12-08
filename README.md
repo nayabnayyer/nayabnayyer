@@ -8,7 +8,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/nayab-nayyer-2b6803321/) •
 [Email](mailto:nayabnayyer882@gmail.com) •
-[Portfolio]([https://nayab-nayyer-portfolio.vercel.app/) •
+[Portfolio]([https://nayab-nayyer-portfolio.vercel.app/]) 
 </div>
 
 ---
